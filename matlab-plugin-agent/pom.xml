@@ -138,12 +138,6 @@
           </execution>
         </executions>
       </plugin>
-      <!-- Adding Jacoco dependency to generate code coverage reports-->
-      <plugin>
-        <groupId>org.jacoco</groupId>
-        <artifactId>jacoco-maven-plugin</artifactId>
-        <version>0.8.6</version>
-      </plugin>
       <!-- Adding plugin to generate Jacoco code coverage report-->
       <plugin>
         <groupId>org.jacoco</groupId>
