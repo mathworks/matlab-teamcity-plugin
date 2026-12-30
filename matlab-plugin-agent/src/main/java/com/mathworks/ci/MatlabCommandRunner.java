@@ -17,7 +17,7 @@ import jetbrains.buildServer.agent.runner.ProgramCommandLine;
 import jetbrains.buildServer.agent.runner.SimpleProgramCommandLine;
 
 import org.apache.commons.io.IOUtils;
-import org.apache.commons.lang.RandomStringUtils;
+import org.apache.commons.lang3.RandomStringUtils;
 import org.apache.commons.io.FileUtils;
 import org.jetbrains.annotations.NotNull;
 import net.lingala.zip4j.ZipFile;
@@ -199,7 +199,7 @@ public class MatlabCommandRunner {
     }
 
     private String getUniqueNameForRunnerFile() {
-        return RandomStringUtils.randomAlphanumeric(8);
+        return RandomStringUtils.secure().nextAlphanumeric(8);
     }
 
     private Boolean isWindows(BuildRunnerContext runnerContext) {
